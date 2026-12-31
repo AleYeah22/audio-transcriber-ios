@@ -2,6 +2,12 @@
 
 App de iPhone que transcribe y resume audios (pensada para WhatsApp, funciona con cualquier app) **100 % en el dispositivo**, sin internet ni servidores.
 
+| Tus audios | Resumen y transcripción | Memos |
+|:---:|:---:|:---:|
+| <img src="docs/list.png" width="250" alt="Lista de audios transcritos con su resumen y palabras clave"> | <img src="docs/detail.png" width="250" alt="Resumen, palabras clave y transcripción de un audio"> | <img src="docs/memos.png" width="250" alt="Memos: un chat contigo mismo con fecha y hora"> |
+
+<sub>Capturas con datos de ejemplo.</sub>
+
 - **Transcripción:** [WhisperKit](https://github.com/argmaxinc/WhisperKit) — Whisper Small o Large v3 Turbo (Core ML / Neural Engine).
 - **Resumen:** [MLX Swift LM](https://github.com/ml-explore/mlx-swift-lm) — Qwen3 1.7B, Qwen3.5 2B o Qwen3 4B (4-bit, GPU).
 - **Chat:** conversación general o sobre un audio concreto, con el mismo modelo Qwen del resumen.
